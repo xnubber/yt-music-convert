@@ -1,0 +1,16 @@
+# 忽略虛擬環境
+venv/
+.venv/
+
+# 忽略打包產出物
+build/
+dist/
+output/
+*.spec
+
+# 忽略二進位執行檔（FFmpeg）
+bin/
+
+# 忽略 Python 快取
+__pycache__/
+*.pyc
